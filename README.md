@@ -83,6 +83,18 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 #### **4. Install Dependencies**
 ```bash
 pip install -r requirements.txt
+
+# If you see an error like this,
+"""
+[notice] A new release of pip is available: 23.1.2 -> 26.0.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+"""
+
+# update first using,
+python.exe -m pip install --upgrade pip
+
+# later run,
+pip install -r requirements.txt
 ```
 
 #### **5. Verify Installation**
@@ -122,10 +134,8 @@ INFO:     Application startup complete.
 
 | URL | Purpose |
 |-----|---------|
-| `http://127.0.0.1:8000/health` | Health check endpoint |
+| `http://127.0.0.1:8000/docs#/Health/health_check_health_get` | Health check endpoint |
 | `http://127.0.0.1:8000/docs` | **Swagger UI** (interactive API documentation) |
-| `http://127.0.0.1:8000/redoc` | ReDoc (alternative documentation) |
-| `http://127.0.0.1:8000/openapi.json` | OpenAPI schema |
 
 **⚠️ Note:** Visiting `http://127.0.0.1:8000/` directly will return 404 - this is normal. Use `/docs` or specific endpoints.
 
