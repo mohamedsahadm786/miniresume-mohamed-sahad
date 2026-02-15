@@ -52,13 +52,13 @@ This REST API provides a complete solution for managing candidate resumes and in
 
 #### **1. Clone Repository**
 ```bash
-git clone https://github.com/yourusername/miniresume-mohamed-sahad.git
+git clone https://github.com/mohamedsahadm786/miniresume-mohamed-sahad.git
 cd miniresume-mohamed-sahad
 ```
 
 #### **2. Create Virtual Environment**
 ```bash
-python -m venv venv
+python -m venv venv # Or py -3.11 -m venv venv
 ```
 
 #### **3. Activate Virtual Environment**
